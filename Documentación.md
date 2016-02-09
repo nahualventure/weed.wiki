@@ -18,7 +18,11 @@ Listado de componentes del toolkit.
 
 ### Navbar
 ```html
-<div we-navbar></div>
+<div we-navbar>
+  <div we-navbar-element></div>
+  <div we-navbar-element></div>
+  ...
+</div>
 ```
 
 #### Elements
