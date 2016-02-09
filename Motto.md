@@ -1,4 +1,3 @@
-# Motto
 * Los scripts siempre se corren en **strict mode**
 * Si todo lo demás es igual, preferimos directivas restringidas 'A'
 
