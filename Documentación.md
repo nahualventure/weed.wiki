@@ -48,7 +48,7 @@ El DDO de cada directiva, por defecto, deberá estar restringido a atributo `res
 <div we-navbar-element position="right"></div>
 ```
 
-##### Logo Element `replace:false`
+##### Logo Element
 ```html
 <a we-navbar-element type="logo" logo="/static/images/logo.png" isotype="/static/images/isotype.png"></a>
 ```
@@ -58,7 +58,7 @@ El DDO de cada directiva, por defecto, deberá estar restringido a atributo `res
 <div we-navbar-element type="search-form" placeholder="Ejemplo"></div>
 ```
 
-##### Link Element `replace:false`
+##### Link Element
 ```html
 <a we-navbar-element type="link" icon="cog">{{ text }}</a>
 ```
@@ -68,7 +68,7 @@ El DDO de cada directiva, por defecto, deberá estar restringido a atributo `res
 <div we-navbar-element type="separator"></div>
 ```
 
-#### Navbar main action `replace:false`
+#### Navbar main action
 ```html
 <div class="navbar-main-action-container">
   <a we-navbar-main-action icon="plus"></a>
