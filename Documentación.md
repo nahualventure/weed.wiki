@@ -1,12 +1,10 @@
 # Componentes
 Listado de componentes del toolkit.
 
-## Elementos
-
-## Directivas
+## Componentes
 El DDO de cada directiva, por defecto, deberá estar restringido a atributo `restrict: 'A'`. Si no se indica lo contrario, también incluya `replace: true`.
 
-### Botones
+### Botones `directive`
 ```html
 <a we-button icon="cog">{{ text }}</a>
 ```
@@ -27,50 +25,80 @@ El DDO de cada directiva, por defecto, deberá estar restringido a atributo `res
 * **block**: hace que el botón ocupe el 100% de su contenedor.
 
 
-### Íconos
+### Íconos `directive`
 ```html
 <i we-icon="cog"></i>
 ```
 
 ### Navbar
 ```html
-<div we-navbar>
+<div class="navbar">
   <div we-navbar-element></div>
   <div we-navbar-element></div>
   ...
 </div>
 ```
 
-#### Elements
+#### Elements `directive`
 ```html
 <div we-navbar-element></div>
 <div we-navbar-element position="left"></div>
 <div we-navbar-element position="right"></div>
 ```
 
-##### Logo Element
+##### Logo Element `directive`
 ```html
 <a we-navbar-element type="logo" logo="/static/images/logo.png" isotype="/static/images/isotype.png"></a>
 ```
 
-##### Search Form Element
+##### Search Form Element `directive`
 ```html
 <div we-navbar-element type="search-form" placeholder="Ejemplo"></div>
 ```
 
-##### Link Element
+##### Link Element `directive`
 ```html
 <a we-navbar-element type="link" icon="cog">{{ text }}</a>
 ```
 
-##### Navbar separator Element
+##### Navbar separator Element `directive`
 ```html
 <div we-navbar-element type="separator"></div>
 ```
 
-#### Navbar main action
+#### Navbar main action `directive`
 ```html
 <div class="navbar-main-action-container">
   <a we-navbar-main-action icon="plus"></a>
 </div>
 ```
+
+### Sidebar
+```html
+<div class="sidebar">
+  ...
+</div>
+```
+
+##### Header `directive`
+```html
+<a we-sidebar-header logo="/static/images/logo.png" isotype="/static/images/isotype.png"></a>
+```
+
+### Sidebar list
+```html
+<ul class="sidebar-list">
+  <li><a we-sidebar-link icon="cog">{{ text }}</a></li>
+  <li><a we-sidebar-link icon="cog">{{ text }}</a></li>
+  ..
+</div>
+```
+
+### Sidebar link
+```html
+<a we-sidebar-link icon="cog">{{ text }}</a></li>
+```
+
+#### Opciones y atributos
+* **icon**: incluye un ícono en el link, este atributo es obligatorio.
+* **position `default|bottom`**: si es bottom, agrega la clase `sidebar-bottom-contractor`
