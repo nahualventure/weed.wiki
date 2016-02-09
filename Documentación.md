@@ -15,6 +15,7 @@ TODO
 Listado de componentes del toolkit.
 
 ## Directivas
+El DDO de cada directiva, por defecto, deberá estar restringido a atributo `restrict: 'A'`. Si no se indica lo contrario, también incluya `replace: true`.
 
 ### Navbar
 ```html
@@ -33,8 +34,10 @@ Listado de componentes del toolkit.
 ```
 
 ##### Logo Element
+DDO **sin reemplazo**
+
 ```html
-<div we-navbar-element type="logo"></div>
+<a we-navbar-element type="logo" logo="/static/images/logo.png" isotype="/static/images/isotype.png"></a>
 ```
 
 ##### Search Form Element
@@ -42,8 +45,23 @@ Listado de componentes del toolkit.
 <div we-navbar-element type="search-form" placeholder="Ejemplo"></div>
 ```
 
-##### Link
+##### Link Element
+DDO **sin reemplazo**
+
 ```html
-<div we-navbar-element type="link" icon="cog">{{ text }}</div>
+<a we-navbar-element type="link" icon="cog">{{ text }}</a>
 ```
 
+##### Navbar separator Element
+```html
+<div we-navbar-element type="separator"></div>
+```
+
+#### Navbar main action
+DDO **sin reemplazo**
+
+```html
+<div class="navbar-main-action-container">
+  <a we-navbar-main-action icon="plus"></a>
+</div>
+```
