@@ -27,7 +27,7 @@ El DDO de cada directiva, por defecto, deberá estar restringido a atributo `res
 * **block**: hace que el botón ocupe el 100% de su contenedor.
 
 
-### Íconos `restrict: 'E'`
+### Íconos
 ```html
 <i we-icon="cog"></i>
 ```
