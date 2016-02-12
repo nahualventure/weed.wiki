@@ -121,3 +121,44 @@ Estas directivas están diseñadas para manipular eventos en distintos tipos de 
 ```html
 <a we-toggle=”#identificador”>Cierra / abre elemento</a>
 ```
+
+## Popup
+Popup genérico. Actualmente definiremos su comportamiento para inline html, pero luego lo extenderemos para que funcione con ajax. Esta directiva debe registrar sus eventos **onOopen** y **onClose**, o exponerlos públicamente para ser consumido por las directivas _guardianes_.
+
+```html
+<div we-popup id=”#identificador”>
+  <div we-popup-title type="simple">{{ text }}</div>
+  <div we-popup-content paddings="true">Algún contenido</div>
+  <div we-popup-actions position="center">
+    <a we-button>{{ text }}</a>
+    <a we-button>{{ text }}</a>
+  </div>
+</div>
+```
+
+### Popup title
+```html
+<div we-popup-title type="simple">{{ text }}</div>
+```
+
+#### Atributos
+* **type `simple|dual`**: este atributo cambia el despliegue de una a dos líneas.
+
+### Popup content
+```html
+<div we-popup-content paddings="true">{{ text }}</div>
+```
+
+#### Atributos
+* **paddings `true|false`**: este atributo cambia agrega o elimina el padding del contenido del popup.
+
+### Popup actions
+```html
+<div we-popup-actions position="right">
+  <a we-button>{{ text }}</a>
+  <a we-button>{{ text }}</a>
+</div>
+```
+
+#### Atributos
+* **position `left|center|right`**: este atributo modifica la alineación de los botones que contiene.
