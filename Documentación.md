@@ -166,9 +166,53 @@ Popup genérico. Actualmente definiremos su comportamiento para inline html, per
 ## Forms
 Distintos componentes para crear formularios.
 
-### Input
+### Input `element`
 ```html
-<input we-popup-actions position="right">
-  <a we-button>{{ text }}</a>
-  <a we-button>{{ text }}</a>
-</div>
+<we-input placeholder="wubalubadubdub"></we-input>
+```
+
+#### Left icon input
+```html
+<we-input left-icon="search" placeholder="wubalubadubdub"></we-input>
+```
+
+#### Right icon input
+```html
+<we-input right-icon="search" placeholder="wubalubadubdub"></we-input>
+```
+
+#### Left button input `needs extra styles`
+```html
+<we-input id="custom-padding" button-position="left" placeholder="wubalubadubdub">
+    <input-button>
+        <a we-button icon="bell" type="danger">Samuel</a>
+    </input-button>
+</we-input>
+```
+
+#### Right icon input
+```html
+<we-input button-position="right" placeholder="wubalubadubdub">
+    <input-button>
+        <a we-button icon="cog" type="success">{{ text }}</a>
+    </input-button>
+</we-input>
+```
+
+#### Left tag input
+```html
+<we-input button-position="left" placeholder="wubalubadubdub">
+    <input-button-tag>
+        <a we-button class="form-input-tag" icon="calendar"></a>
+    </input-button-tag>
+</we-input>
+```
+
+#### Right tag input
+```html
+<we-input button-position="right" placeholder="wubalubadubdub">
+    <input-button-tag>
+        <a we-button class="form-input-tag" icon="cog"></a>
+    </input-button-tag>
+</we-input>
+```
