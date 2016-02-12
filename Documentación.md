@@ -162,3 +162,13 @@ Popup genérico. Actualmente definiremos su comportamiento para inline html, per
 
 #### Atributos
 * **position `left|center|right`**: este atributo modifica la alineación de los botones que contiene.
+
+## Forms
+Distintos componentes para crear formularios.
+
+### Input
+```html
+<input we-popup-actions position="right">
+  <a we-button>{{ text }}</a>
+  <a we-button>{{ text }}</a>
+</div>
