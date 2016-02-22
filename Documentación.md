@@ -122,6 +122,11 @@ Estas directivas están diseñadas para manipular eventos en distintos tipos de 
 <a we-toggle=”#identificador”>Cierra / abre elemento</a>
 ```
 
+### Close all
+```html
+<a we-close-all=”#identificador”>Cierra todos los elementos abiertos</a>
+```
+
 ## Popup
 Popup genérico. Actualmente definiremos su comportamiento para inline html, pero luego lo extenderemos para que funcione con ajax. Esta directiva debe registrar sus eventos **onOopen** y **onClose**, o exponerlos públicamente para ser consumido por las directivas _guardianes_.
 
