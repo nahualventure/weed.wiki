@@ -74,8 +74,10 @@ El DDO de cada directiva, por defecto, deberá estar restringido a atributo `res
 ```
 
 ### Sidebar
+Se registra para abrirse, cerrarse o togglearse usando guardianes.
+
 ```html
-<div class="sidebar">
+<div we-sidebar id="sidebar">
   ...
 </div>
 ```
@@ -101,7 +103,7 @@ El DDO de cada directiva, por defecto, deberá estar restringido a atributo `res
 
 #### Opciones y atributos
 * **icon**: incluye un ícono en el link, este atributo es obligatorio.
-* **position `default|bottom`**: si es bottom, agrega la clase `sidebar-bottom-contractor`
+* **position `default|bottom`**: si es bottom, agrega la clase `sidebar-bottom-action`
 
 ## Guardianes
 Estas directivas están diseñadas para manipular eventos en distintos tipos de elementos. Para ello, de alguna manera las directivas _abribles y cerrables_ deben registrarse, para que estas directivas puedan trabajar con ellas. La idea es programarlas de manera genérica, de tal manera que puedan existir distintos tipos de directivas con las que puedan interactuar (**ejemplo**: popups, alertas, sidebar, etcétera).
