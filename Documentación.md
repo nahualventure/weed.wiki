@@ -317,13 +317,31 @@ promise.then(
 * **strRoute:** Recibe ruta del endpoint donde se encuentra el servicio de login en el REST API.
 * **objectData:** Es un objeto con keys que el endpoint requiera.
 
-###
+
 
 ### Logout
-Elimena el JWT causando que el usuario pierda la autentificacion.
+Elimena el JWT causando que el usuario pierda la autenticacion.
 
 ```javascript
 
 weedAuthService.logout();
 
 ``` 
+
+### isAuth
+Revisa si usuario esta autenticado. 
+
+```javascript
+
+weedAuthService.isAuth();
+
+```
+
+### getUser
+Obtiene los Datos devueltos por el servicio de Login( Se esperan los datos basicos de usario).
+```javascript
+
+weedAuthService.getUser();
+
+```
+
