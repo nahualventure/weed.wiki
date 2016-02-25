@@ -270,3 +270,26 @@ Incluye una directiva wrapper (tabset) que contendrá una o más tabs. El compor
   </div>
 </div>
 ```
+
+# Services 
+
+## JWT Auth
+JWT Auth, es un servicio para facilitar la autentificacion a un _endpoint_ basado en _JSON_ _WEB_ _TOKENS_ [JWT Doc](https://jwt.io/) . 
+
+### Set Up
+```javascript
+(function(angular){
+  'use strict';
+  angular
+    .module('testModule', ['weed.auth'])
+    .controller('testController', testCtrl);
+
+})(angular);
+```
+
+### Login
+login hace la autentificacion inicial con el servidor para recibir el JWT token.
+
+```javascript
+
+```
