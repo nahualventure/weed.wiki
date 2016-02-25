@@ -301,7 +301,16 @@ Autentica a un usuario contra el API configurado usando el protocolo JWT.
 
 ```javascript
 
-weedAuthService.login(strRoute, objectData);
+var promise = weedAuthService.login(strRoute, objectData);
+
+promise.then(
+  function (data) {
+    // code to handle if resolve.
+  },
+  function (data) {
+    // code to handle if reject.
+  }
+);
 
 ```
 #### Pramaetros:
