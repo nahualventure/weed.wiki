@@ -297,8 +297,13 @@ JWT Auth, es un servicio para facilitar la autentificacion a un _endpoint_ basad
 ```
 
 ### Login
-login hace la autentificacion inicial con el servidor para recibir el JWT token.
+Autentica a un usuario contra el API configurado usando el protocolo JWT.
 
 ```javascript
 
+weedAuthService.login(strRoute, objectData);
+
 ```
+#### Pramaetros:
+* **strRoute:** Recibe ruta del endpoint donde se encuentra el servicio de login en el REST API.
+* **objectData:** Es un objeto con keys que el endpoint requiera.
