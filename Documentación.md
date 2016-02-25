@@ -283,7 +283,16 @@ JWT Auth, es un servicio para facilitar la autentificacion a un _endpoint_ basad
   angular
     .module('testModule', ['weed.auth'])
     .controller('testController', testCtrl);
+    
+  testCtrl.$inject = ['weedAuthService'];
 
+  function testCtrl(weedAuthService) {
+    // API base route endpoit setup
+    weedAuthService.setApiBase('http://domain.com/api');
+
+    // Weed's auth service usage goes here
+    
+  }
 })(angular);
 ```
 
