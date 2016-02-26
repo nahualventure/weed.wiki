@@ -329,12 +329,9 @@ login = function(){
           );
 
   r.error(function(d){
-    console.log("Error: ");
-    console.dir(d);
+    //Code if error or bad request or invalid username and password goes here.    
   }).success(function(d){
-      console.log("Success: ");
-      console.log(localStorage);
-      console.log(weedJWTAuthService.getUser('finance'));
+      // If login is a success code goes here.
 });
 ```
 #### Pramaetros:
