@@ -289,7 +289,17 @@ JWT Auth, es un servicio para facilitar la autentificacion a un _endpoint_ basad
     function weedConfig($httpProvider){
       $httpProvider.interceptors.push('weedJWTInterceptor');
     }
-  
+    
+    //
+    function weedRun(weedJWTAuthService){
+      weedJWTAuthService.addNewApi({
+                id: 'finance',
+                url: 'http://127.0.0.1:8000',
+                autoRefresh: {
+                enabled: true,
+                timeDelta: 290
+      }
+                });
   }
 })(angular);
 ```
