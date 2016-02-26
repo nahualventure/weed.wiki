@@ -285,12 +285,14 @@ JWT Auth, es un servicio para facilitar la autentificacion a un _endpoint_ basad
     .module('testModule', ['weed.auth'])
     .controller('testController', testCtrl);
     
-    // El propósito de esta función es que habilitar al interceptor, para que pueda capturar los request HTTP.  
+    // El propósito de esta función es que habilitar al interceptor, para que pueda capturar los request HTTP.
+    // No es necesario que haga ni un cambio en esta función.   
     function weedConfig($httpProvider){
       $httpProvider.interceptors.push('weedJWTInterceptor');
     }
     
-    //
+
+    // Esta función es la que hace la configuración inicial de la API con el paquete. 
     function weedRun(weedJWTAuthService){
       weedJWTAuthService.addNewApi({
                 id: 'finance',
@@ -298,11 +300,19 @@ JWT Auth, es un servicio para facilitar la autentificacion a un _endpoint_ basad
                 autoRefresh: {
                 enabled: true,
                 timeDelta: 290
-      }
-                });
-  }
+                }
+      });
+    }
+
+
 })(angular);
 ```
+##### Objeto:
+* **id:** id es el nombre que uno le quiere asignar a la API. Este valo tiene que ser **UNICO**.
+* **url** Es el url a la API.
+* **AuthoRefresh.enable** es para habilitar que el token se refresque de forma autmatica es importante recordar que si el usuario no manda request el token no se refresca (default true).
+* **AutoRefresh.timeDelta** es el tiempo en el cual siempre se va a expirar el token.
+
 
 ### Login
 Autentica a un usuario contra el API configurado usando el protocolo JWT.
