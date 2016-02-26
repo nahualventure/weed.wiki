@@ -319,17 +319,23 @@ Autentica a un usuario contra el API configurado usando el protocolo JWT.
 
 ```javascript
 
-var promise = weedAuthService.login(strRoute, objectData);
+login = function(){
+  var r = weedJWTAuthService.login(
+               'finance',
+               {
+                 username: 'root',
+                 password: 'root'
+               }
+          );
 
-promise.then(
-  function (data) {
-    // code to handle if resolve.
-  },
-  function (data) {
-    // code to handle if reject.
-  }
-);
-
+  r.error(function(d){
+    console.log("Error: ");
+    console.dir(d);
+  }).success(function(d){
+      console.log("Success: ");
+      console.log(localStorage);
+      console.log(weedJWTAuthService.getUser('finance'));
+});
 ```
 #### Pramaetros:
 * **strRoute:** Recibe ruta del endpoint donde se encuentra el servicio de login en el REST API.
