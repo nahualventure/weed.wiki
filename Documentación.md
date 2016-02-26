@@ -354,7 +354,7 @@ Revisa si usuario esta autenticado.
 
 ```javascript
 
-weedAuthService.isAuth();
+weedAuthService.isAuthenticated();
 
 ```
 
