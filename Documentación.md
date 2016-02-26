@@ -274,7 +274,8 @@ Incluye una directiva wrapper (tabset) que contendrá una o más tabs. El compor
 # Services 
 
 ## JWT Auth
-JWT Auth, es un servicio para facilitar la autentificacion a un _endpoint_ basado en _JSON_ _WEB_ _TOKENS_ [JWT Doc](https://jwt.io/) . 
+JWT Auth, es un servicio para facilitar la autentificacion a un _endpoint_ basado en _JSON_ _WEB_ _TOKENS_ [JWT Doc]
+(https://jwt.io/).  
 
 ### Set Up
 ```javascript
@@ -284,14 +285,11 @@ JWT Auth, es un servicio para facilitar la autentificacion a un _endpoint_ basad
     .module('testModule', ['weed.auth'])
     .controller('testController', testCtrl);
     
-  testCtrl.$inject = ['weedAuthService'];
-
-  function testCtrl(weedAuthService) {
-    // API base route endpoit setup
-    weedAuthService.setApiBase('http://domain.com/api');
-
-    // Weed's auth service usage goes here
-    
+    // El propósito de esta función es que habilitar al interceptor, para que pueda capturar los request HTTP.  
+    function weedConfig($httpProvider){
+      $httpProvider.interceptors.push('weedJWTInterceptor');
+    }
+  
   }
 })(angular);
 ```
