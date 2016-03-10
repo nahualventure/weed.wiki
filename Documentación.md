@@ -230,6 +230,40 @@ Si colocas un botón con un sizing class menor que su input contenedor, el botó
 </div>
 ```
 
+## Labels
+Se elige la notación de labels como wrappers:
+
+```html
+<label>
+  {{ text }}
+  <input type="text" placeholder="Nice">
+</label>
+```
+
+## Checkbox y radio buttons
+
+```html
+<label>
+  {{ text }}
+  <input type="checkbox" placeholder="Nice">
+</label>
+
+<label>
+  {{ text }}
+  <input type="radio" placeholder="Nice">
+</label>
+
+<label>
+  <input type="checkbox" placeholder="Nice">
+  {{ text }}
+</label>
+
+<label>
+  <input type="radio" placeholder="Nice">
+  {{ text }}
+</label>
+```
+
 ## Tabs
 Incluye una directiva wrapper (tabset) que contendrá una o más tabs. El comportamiento por defecto incluye título e ícono en el tab.
 
