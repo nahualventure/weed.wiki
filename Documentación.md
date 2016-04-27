@@ -6,50 +6,7 @@ El DDO de cada directiva, por defecto, deberá estar restringido a atributo `res
 
 ### Íconos `directive`
 ```html
-<i we-icon="cog"></i>
-```
-
-### Navbar
-```html
-<div class="navbar">
-  <div we-navbar-element></div>
-  <div we-navbar-element></div>
-  ...
-</div>
-```
-
-#### Elements `directive`
-```html
-<div we-navbar-element></div>
-<div we-navbar-element position="left"></div>
-<div we-navbar-element position="right"></div>
-```
-
-##### Logo Element `directive`
-```html
-<a we-navbar-element type="logo" logo="/static/images/logo.png" isotype="/static/images/isotype.png"></a>
-```
-
-##### Search Form Element `directive`
-```html
-<div we-navbar-element type="search-form" placeholder="Ejemplo"></div>
-```
-
-##### Link Element `directive`
-```html
-<a we-navbar-element type="link" icon="cog">{{ text }}</a>
-```
-
-##### Navbar separator Element `directive`
-```html
-<div we-navbar-element type="separator"></div>
-```
-
-#### Navbar main action `directive`
-```html
-<div class="navbar-main-action-container">
-  <a we-navbar-main-action icon="plus"></a>
-</div>
+<we-icon icon="cog"></i>
 ```
 
 ### Sidebar
