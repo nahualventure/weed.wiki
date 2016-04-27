@@ -71,3 +71,36 @@ Los offsets proveen una sintaxis de prefijos y sufijos similar a la de las colum
 
 ### Render en pantallas grandes (1300px - ) ``off-l-8``
 ![Large](http://nozzmo.com/weed/assets/images/offset_large.jpg)
+
+# Horizontal Alignment
+
+```html
+<div class="grid">
+    <div class="row center-m end-l start-xs">
+        <div class="col xs-6">
+            <div class="box">Start</div>
+        </div>
+    </div>
+
+    <div class="row center-xs end-m start-l">
+        <div class="col xs-6">
+            <div class="box">Center</div>
+        </div>
+    </div>
+
+    <div class="row center-l end-xs start-m">
+        <div class="col xs-6">
+            <div class="box">End</div>
+        </div>
+    </div>
+</div>
+```
+
+### Render en pantallas pequeñas (0 - 985px)
+![Small](http://nozzmo.com/weed/assets/images/horizontal_small.jpg)
+
+### Render en pantallas medianas (985px - 1300px)
+![Mid](http://nozzmo.com/weed/assets/images/horizontal_mid.jpg)
+
+### Render en pantallas grandes (1300px - )
+![Large](http://nozzmo.com/weed/assets/images/horizontal_large.jpg)
