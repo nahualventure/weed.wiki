@@ -63,13 +63,13 @@ Permiten posicionar cualquier columna en un lugar específico del grid, no neces
 
 Los offsets proveen una sintaxis de prefijos y sufijos similar a la de las columnas.
 
-### Render en pantallas pequeñas (0 - 985px) ``no offset``
+## Render en pantallas pequeñas (0 - 985px) ``no offset``
 ![Small](http://nozzmo.com/weed/assets/images/offset_small.jpg)
 
-### Render en pantallas medianas (985px - 1300px) ``off-m-6``
+## Render en pantallas medianas (985px - 1300px) ``off-m-6``
 ![Mid](http://nozzmo.com/weed/assets/images/offset_mid.jpg)
 
-### Render en pantallas grandes (1300px - ) ``off-l-8``
+## Render en pantallas grandes (1300px - ) ``off-l-8``
 ![Large](http://nozzmo.com/weed/assets/images/offset_large.jpg)
 
 # Horizontal Alignment
@@ -96,11 +96,116 @@ Los offsets proveen una sintaxis de prefijos y sufijos similar a la de las colum
 </div>
 ```
 
-### Render en pantallas pequeñas (0 - 985px)
+## Render en pantallas pequeñas (0 - 985px)
 ![Small](http://nozzmo.com/weed/assets/images/horizontal_small.jpg)
 
-### Render en pantallas medianas (985px - 1300px)
+## Render en pantallas medianas (985px - 1300px)
 ![Mid](http://nozzmo.com/weed/assets/images/horizontal_mid.jpg)
 
-### Render en pantallas grandes (1300px - )
+## Render en pantallas grandes (1300px - )
 ![Large](http://nozzmo.com/weed/assets/images/horizontal_large.jpg)
+
+# Vertical Alignment
+
+```html
+<div class="grid">
+    <div class="ref row top-xs middle-m bottom-l">
+        <div class="col">
+            <div class="ref box">Ref</div>
+        </div>
+
+        <div class="col">
+            <div class="box">Top</div>
+        </div>
+    </div>
+
+    <div class="ref row middle-xs top-l bottom-m">
+        <div class="col">
+            <div class="ref box">Ref</div>
+        </div>
+
+        <div class="col">
+            <div class="box">Middle</div>
+        </div>
+    </div>
+
+    <div class="ref row bottom-xs middle-l top-m">
+        <div class="col">
+            <div class="ref box">Ref</div>
+        </div>
+
+        <div class="col">
+            <div class="box">Bottom</div>
+        </div>
+    </div>
+</div>
+```
+
+## Render en pantallas pequeñas (0 - 985px)
+![Small](http://nozzmo.com/weed/assets/images/vertical_small.jpg)
+
+## Render en pantallas medianas (985px - 1300px)
+![Mid](http://nozzmo.com/weed/assets/images/vertical_mid.jpg)
+
+## Render en pantallas grandes (1300px - )
+![Large](http://nozzmo.com/weed/assets/images/vertical_large.jpg)
+
+# Autowidth
+El grid permite auto-ajustar el tamaño de sus columnas si no especificas el tamaño y los breakpoints manualmente:
+
+```html
+<div class="grid">
+        <div class="row">
+            <div class="col">
+                <div class="box">1</div>
+            </div>
+            <div class="col">
+                <div class="box">2</div>
+            </div>
+            <div class="col">
+                <div class="box">3</div>
+            </div>
+            <div class="col">
+                <div class="box">4</div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <div class="box">1</div>
+            </div>
+            <div class="col">
+                <div class="box">2</div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <div class="box">1</div>
+            </div>
+            <div class="col">
+                <div class="box">2</div>
+            </div>
+            <div class="col">
+                <div class="box">3</div>
+            </div>
+            <div class="col">
+                <div class="box">4</div>
+            </div>
+            <div class="col">
+                <div class="box">5</div>
+            </div>
+            <div class="col">
+                <div class="box">6</div>
+            </div>
+            <div class="col">
+                <div class="box">7</div>
+            </div>
+            <div class="col">
+                <div class="box">8</div>
+            </div>
+        </div>
+    </div>
+```
+
+![Large](http://nozzmo.com/weed/assets/images/autowidth.jpg)
