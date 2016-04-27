@@ -2,21 +2,21 @@ Estas directivas están diseñadas para manipular eventos en distintos tipos de 
 
 # Open
 ```html
-<a we-open=”#identificador”>Abrir elemento</a>
+<a we-open="#identificador">Abrir elemento</a>
 ```
 
 # Close
 ```html
-<a we-close=”#identificador”>Cierra elemento</a>
+<a we-close="#identificador">Cierra elemento</a>
 <a we-close>Cierra todos</a>
 ```
 
 # Toggle
 ```html
-<a we-toggle=”#identificador”>Cierra / abre elemento</a>
+<a we-toggle="#identificador">Cierra / abre elemento</a>
 ```
 
 # Close all
 ```html
-<a we-close-all=”#identificador”>Cierra todos los elementos abiertos</a>
+<a we-close-all="#identificador">Cierra todos los elementos abiertos</a>
 ```
