@@ -47,15 +47,15 @@ Permiten posicionar cualquier columna en un lugar específico del grid, no neces
 <div class="grid">
     <div class="row">
         <div class="col xs-12 m-6 l-4 off-m-6 off-l-8">
-            <div class="box">A</div>
+            A
         </div>
 
         <div class="col xs-12 m-6 l-4">
-            <div class="box">B</div>
+            B
         </div>
 
         <div class="col xs-12 m-6 l-4">
-            <div class="box">C</div>
+            C
         </div>
     </div>
 </div>
@@ -78,19 +78,19 @@ Los offsets proveen una sintaxis de prefijos y sufijos similar a la de las colum
 <div class="grid">
     <div class="row center-m end-l start-xs">
         <div class="col xs-6">
-            <div class="box">Start</div>
+            Start
         </div>
     </div>
 
     <div class="row center-xs end-m start-l">
         <div class="col xs-6">
-            <div class="box">Center</div>
+            Center
         </div>
     </div>
 
     <div class="row center-l end-xs start-m">
         <div class="col xs-6">
-            <div class="box">End</div>
+            End
         </div>
     </div>
 </div>
@@ -109,33 +109,33 @@ Los offsets proveen una sintaxis de prefijos y sufijos similar a la de las colum
 
 ```html
 <div class="grid">
-    <div class="ref row top-xs middle-m bottom-l">
+    <div class="row top-xs middle-m bottom-l">
         <div class="col">
-            <div class="ref box">Ref</div>
+            Ref
         </div>
 
         <div class="col">
-            <div class="box">Top</div>
-        </div>
-    </div>
-
-    <div class="ref row middle-xs top-l bottom-m">
-        <div class="col">
-            <div class="ref box">Ref</div>
-        </div>
-
-        <div class="col">
-            <div class="box">Middle</div>
+            Top
         </div>
     </div>
 
-    <div class="ref row bottom-xs middle-l top-m">
+    <div class="row middle-xs top-l bottom-m">
         <div class="col">
-            <div class="ref box">Ref</div>
+            Ref
         </div>
 
         <div class="col">
-            <div class="box">Bottom</div>
+            Middle
+        </div>
+    </div>
+
+    <div class="row bottom-xs middle-l top-m">
+        <div class="col">
+            Ref
+        </div>
+
+        <div class="col">
+            Bottom
         </div>
     </div>
 </div>
@@ -157,55 +157,81 @@ El grid permite auto-ajustar el tamaño de sus columnas si no especificas el tam
 <div class="grid">
         <div class="row">
             <div class="col">
-                <div class="box">1</div>
+                1
             </div>
             <div class="col">
-                <div class="box">2</div>
+                2
             </div>
             <div class="col">
-                <div class="box">3</div>
+                3
             </div>
             <div class="col">
-                <div class="box">4</div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col">
-                <div class="box">1</div>
-            </div>
-            <div class="col">
-                <div class="box">2</div>
+                4
             </div>
         </div>
 
         <div class="row">
             <div class="col">
-                <div class="box">1</div>
+                1
             </div>
             <div class="col">
-                <div class="box">2</div>
+                2
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                1
             </div>
             <div class="col">
-                <div class="box">3</div>
+                2
             </div>
             <div class="col">
-                <div class="box">4</div>
+                3
             </div>
             <div class="col">
-                <div class="box">5</div>
+                4
             </div>
             <div class="col">
-                <div class="box">6</div>
+                5
             </div>
             <div class="col">
-                <div class="box">7</div>
+                6
             </div>
             <div class="col">
-                <div class="box">8</div>
+                7
+            </div>
+            <div class="col">
+                8
             </div>
         </div>
     </div>
 ```
 
+## Render
 ![Large](http://nozzmo.com/weed/assets/images/autowidth.jpg)
+
+# Full Height Frames
+```html
+<body>
+    <div class="grid frame">
+        <div class="row">
+            <div class="col xs-3">
+                A
+            </div>
+
+            <div class="col xs-3">
+                B
+            </div>
+
+            <div class="col xs-3">
+                C
+            </div>
+
+            <div class="col xs-3">
+                D
+            </div>
+        </div>
+    </div>
+</div>
+```
