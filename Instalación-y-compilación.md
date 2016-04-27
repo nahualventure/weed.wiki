@@ -12,6 +12,18 @@ Recomendamos usarlo en conjunto con generadores como [angular-gulp](https://gith
 bower install edoo-project/weed --save
 ```
 
+# Contribuciones
+Para contribuir al proyecto, crea un fork del branch `master` y cuando hayas completado el desarrollo de una feature o el fix de algún bug, crea un pull request.
+
+Asumiendo que tienes todas las dependencias descritas en la sección siguiente, y luego de haber descargado el código fuente, corre los siguientes comandos desde la carpeta principal del proyecto:
+
+```bash
+npm install
+bower install
+gulp
+```
+Estos comandos instalarán todas las librerías de NPM y de frontend necesarias para desarrollar. Además levantará un ambiente de sandbox en el que puedes probar tus cambios realizados.
+
 # Dependencias
 
 ## De desarrollo
